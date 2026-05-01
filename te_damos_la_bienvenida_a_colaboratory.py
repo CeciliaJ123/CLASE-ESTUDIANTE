@@ -1,4 +1,4 @@
-class Empleado:
+class Estudiante:
     def __init__(self, nombre, apellido, cedula, email, semestre, materias):
         # Atributos privados (Encapsulados)
         self.__nombre = nombre
